@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  color: #333;
+  margin: 0;
+}
+
+.shapka {
+  padding: 10px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.knopka-menu {
+  padding: 8px 10px;
+  border: 0;
+  background: #f5f5f5;
+}
+
+.knopka-menu:hover, .knopka-menu.active {
+  background: #eee;
+}
+
+main {
+  width: 1000px;
+  margin: 20px auto;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 15px;
+  margin: 0 0 6px 0;
+}
+
+.serii {
+  color: #888;
+  font-size: 13px;
+}
+
+input, select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  font-family: inherit;
+}
+
+.kartochka {
+  display: inline-block;
+  width: 300px;
+  vertical-align: top;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 0 10px 10px 0;
+}
+
+.foto {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.foto img {
+  max-width: 90%;
+  max-height: 90px;
+}
+
+.opis {
+  color: #777;
+  font-size: 12px;
+}
+
+.cena {
+  color: #555;
+}
+
+.serdce {
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.serdce.dobil {
+  color: #d33;
+}
+
+.knopka {
+  padding: 7px 10px;
+  background: #f0f0f0;
+  border: 1px solid #bbb;
+}
+
+.knopka:hover {
+  background: #e4e4e4;
+}
+
+.knopka.vtoraya {
+  margin-left: 6px;
+}
+
+.stroka {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.boks, .admboks {
+  max-width: 700px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+.forma label {
+  display: block;
+  margin: 0 0 8px 0;
+}
+
+.forma input {
+  width: 300px;
+  margin-top: 4px;
+}
+
+.ksylka {
+  border: 0;
+  background: none;
+  text-decoration: underline;
+}
+
+.yvedomlenie {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #bbb;
+  background: #f5f5f5;
+}
+
+.znachok {
+  color: #777;
+}

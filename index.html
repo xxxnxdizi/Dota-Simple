@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>dotaforswag</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shapka">
+    <a class="logo" href="#">Dota2Shop</a>
+    <nav class="menu">
+      <button type="button" class="knopka-menu active" data-page="tovary">Товары</button>
+      <button type="button" class="knopka-menu" data-page="izbrannoe">Избранное <span id="schet-izbrannogo" class="znachok">0</span></button>
+      <button type="button" class="knopka-menu" data-page="korzina">Корзина <span id="schet-korziny" class="znachok">0</span></button>
+      <button type="button" class="knopka-menu" data-page="profil">Профиль</button>
+      <button type="button" class="knopka-menu admin-link" data-page="admin" style="display:none">Админка</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="yvedomlenie" class="yvedomlenie" style="display:none"></div>
+
+    <section id="page-tovary" class="stranitsa">
+      <div class="verhutysh">
+        <div>
+          <h1>Предметы</h1>
+          <p id="status" class="serii">Загружаю предметы из доты...</p>
+        </div>
+        <div class="poisk">
+          <input id="poisk" type="search" placeholder="Найти предмет...">
+          <select id="kategorii">
+            <option value="все">Все предметы</option>
+            <option>Расходники</option>
+            <option>Компоненты</option>
+            <option>Обычные</option>
+            <option>Редкие</option>
+            <option>Эпические</option>
+            <option>Артефакты</option>
+            <option>Тайный магазин</option>
+          </select>
+        </div>
+      </div>
+      <div id="shmotki" class="shmotki"></div>
+    </section>
+
+    <section id="page-izbrannoe" class="stranitsa" style="display:none">
+      <div class="verhutysh"><h1>Избранное</h1></div>
+      <div id="izbrannoe" class="shmotki"></div>
+    </section>
+
+    <section id="page-korzina" class="stranitsa" style="display:none">
+      <div class="verhutysh"><h1>Корзина</h1></div>
+      <div id="korzina"></div>
+    </section>
+
+    <section id="page-profil" class="stranitsa" style="display:none">
+      <div class="verhutysh"><h1>Профиль</h1></div>
+      <div id="profil" class="boks"></div>
+    </section>
+
+    <section id="page-admin" class="stranitsa" style="display:none">
+      <div class="verhutysh"><h1>Админка</h1></div>
+      <div id="admin"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
